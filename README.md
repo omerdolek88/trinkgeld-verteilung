@@ -35,4 +35,4 @@ Für jede Person wird ein gewichteter Wert berechnet: `Stunden × Faktor`. Das G
 
 ## Motivation & Lernziel
 
-Dieses Projekt entstand, um die Automatisierung wiederkehrender Berechnungsprozesse mit Excel-VBA praktisch umzusetzen — von der Verarbeitung tabellarischer Daten bis zu einer gewichteten, nachvollziehbaren Verteilungslogik.
+Motiviert durch eine reale Aufgabe aus dem Backoffice eines Restaurants, entstand dieses Projekt, um die Automatisierung wiederkehrender Berechnungsprozesse mit Excel-VBA praktisch umzusetzen. Dadurch konnte in einem einfachen Prozess durch eine kleine Automatisierung eine spürbare Zeitersparnis erzielt werden — von der Verarbeitung tabellarischer Daten bis zu einer gewichteten, nachvollziehbaren Verteilungslogik.
